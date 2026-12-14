@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Model Prediction</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+        min-height: 100vh;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: white;
+        font-size: 36px;
+        margin-bottom: 30px;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+
+    form {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 35px;
+        border-radius: 20px;
+        max-width: 550px;
+        width: 100%;
+        margin: auto;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    label {
+        display: block;
+        margin-top: 18px;
+        margin-bottom: 7px;
+        font-weight: bold;
+        color: #444;
+        font-size: 14px;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s;
+        background: #f9f9ff;
+    }
+
+    input:focus {
+        border-color: #764ba2;
+        box-shadow: 0 0 8px rgba(118,75,162,0.3);
+        background: white;
+    }
+
+    button {
+        display: block;
+        width: 100%;
+        margin-top: 30px;
+        padding: 14px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: linear-gradient(135deg, #764ba2, #e056fd);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(118,75,162,0.4);
+    }
+
+    .result {
+        max-width: 550px;
+        width: 100%;
+        margin: 25px auto;
+        padding: 20px;
+        text-align: center;
+        font-size: 22px;
+        font-weight: bold;
+        color: #155724;
+        background: #d4edda;
+        border: 2px solid #28a745;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 25px 12px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        form {
+            padding: 22px;
+        }
+    }
+</style>
+</head>
+<body>
+    <h1>Credit Card Prediction</h1>
+    <form method="post">
+        <label>Age</label>
+        <input type="number" step="any" name="Age" required>
+        <label>Number Of Open Credit Lines And Loans</label>
+        <input type="number" step="any" name="NumberOfOpenCreditLinesAndLoans" required>
+        <label>Number Real Estate Loans Or Lines</label>
+        <input type="number" step="any" name="NumberRealEstateLoansOrLines" required>
+        <label>Monthly Income </label>
+        <input type="number" step="any" name="MonthlyIncome_replaced" required>
+        <label>Gender Male (Male=1, Female=0)</label>
+        <input type="number" name="Gender_Male" required>
+        <label>Region East (Yes=1, NO=0)</label>
+        <input type="number" name="Region_East" required>
+        <label>Region North (Yes=1, NO=0)</label>
+        <input type="number" name="Region_North" required>
+        <label>Region South (Yes=1, NO=0)</label>
+        <input type="number" name="Region_South" required>
+        <label>Region West (Yes=1, NO=0)</label>
+        <input type="number" name="Region_West" required>
+        <label>Own House  (Yes=1, NO=0)</label>
+        <input type="number" step="any" name="Rented_OwnHouse_con" required>
+        <label>Occupation</label>
+        <input type="number" step="any" name="Occupation_con" required>
+        <label>Education </label>
+        <input type="number" step="any" name="Education_con" required>
+        <button type="submit">Predict</button>
+    </form>
+    {% if prediction is not none %}
+        <div class="result">Prediction: {{ prediction }}</div>
+    {% endif %}
+</body>
+</html>

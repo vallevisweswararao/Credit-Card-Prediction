@@ -1,0 +1,333 @@
+2026-12-14 11:40:25,679 - INFO - The Number of rows and columns was : (150002, 18)
+2026-12-14 11:40:25,679 - INFO -         NPA Status  ...  Good_Bad
+150000         NaN  ...       NaN
+150001         NaN  ...       NaN
+
+[2 rows x 18 columns]
+2026-12-14 11:40:25,703 - INFO - NULL values in the values : NPA Status                                  2
+RevolvingUtilizationOfUnsecuredLines        2
+age                                         2
+Gender                                      2
+Region                                      2
+MonthlyIncome                           29733
+Rented_OwnHouse                             2
+Occupation                                  2
+Education                                   2
+NumberOfTime30-59DaysPastDueNotWorse        2
+DebtRatio                                   2
+MonthlyIncome.1                         29733
+NumberOfOpenCreditLinesAndLoans             2
+NumberOfTimes90DaysLate                     2
+NumberRealEstateLoansOrLines                2
+NumberOfTime60-89DaysPastDueNotWorse        2
+NumberOfDependents                       3924
+Good_Bad                                    2
+dtype: int64
+2026-12-14 11:40:25,739 - INFO - NULL values in the values : NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           29731
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3924
+Good_Bad                                    0
+dtype: int64
+2026-12-14 11:40:25,760 - INFO - Training dataset size : 
+ (120000, 16) (120000,) 
+2026-12-14 11:40:25,760 - INFO - Testing dataset size : 
+ (30000, 16) (30000,) 
+2026-12-14 11:40:25,773 - INFO - Before giving to function:
+ NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           23767
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3165
+dtype: int64
+2026-12-14 11:40:25,777 - INFO - Before giving to function:
+ NPA Status                                 0
+RevolvingUtilizationOfUnsecuredLines       0
+age                                        0
+Gender                                     0
+Region                                     0
+MonthlyIncome                           5964
+Rented_OwnHouse                            0
+Occupation                                 0
+Education                                  0
+NumberOfTime30-59DaysPastDueNotWorse       0
+DebtRatio                                  0
+NumberOfOpenCreditLinesAndLoans            0
+NumberOfTimes90DaysLate                    0
+NumberRealEstateLoansOrLines               0
+NumberOfTime60-89DaysPastDueNotWorse       0
+NumberOfDependents                       759
+dtype: int64
+2026-12-14 11:40:25,878 - INFO - After giving to function:
+ NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2026-12-14 11:40:25,882 - INFO - After giving to function:
+ NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2026-12-14 11:40:25,892 - INFO - Train Numerical columns : (120000, 11): 
+ :Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='object')
+2026-12-14 11:40:25,892 - INFO - Test Numerical columns : (30000, 11): 
+ :Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='object')
+2026-12-14 11:40:25,892 - INFO - Train categorical columns : (120000, 5): 
+ :Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2026-12-14 11:40:25,892 - INFO - Test categorical columns : (30000, 5): 
+ :Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2026-12-14 11:40:26,642 - INFO - X_train categorical columns and data was: Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object'):
+:        Gender   Region Rented_OwnHouse   Occupation     Education
+104025  Female     West        Ownhouse     Self_Emp      Graduate
+5415      Male    South        Ownhouse     Self_Emp        Matric
+75612   Female  Central          Rented  Non-officer  Professional
+138169    Male     West        Ownhouse  Non-officer  Professional
+87184   Female  Central        Ownhouse  Non-officer      Graduate
+108083    Male    South        Ownhouse     Self_Emp        Matric
+138046    Male     West        Ownhouse  Non-officer  Professional
+17518     Male    North        Ownhouse     Self_Emp     Post-Grad
+93438   Female  Central          Rented     Self_Emp      Graduate
+149607    Male    South          Rented     Officer2  Professional
+2026-12-14 11:40:26,644 - INFO - X_test categorical columns and data was: Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object'):
+:        Gender   Region Rented_OwnHouse   Occupation     Education
+59770     Male  Central          Rented     Self_Emp  Professional
+21362   Female    North          Rented     Officer3     Post-Grad
+127324  Female     East          Rented     Officer1     Post-Grad
+140509    Male     West          Rented  Non-officer  Professional
+144297    Male     West          Rented     Officer2  Professional
+96370   Female  Central        Ownhouse  Non-officer      Graduate
+49742   Female     East          Rented     Self_Emp     Post-Grad
+47389   Female     East          Rented     Self_Emp     Post-Grad
+58378     Male     East        Ownhouse  Non-officer  Professional
+69047     Male  Central        Ownhouse  Non-officer  Professional
+2026-12-14 11:40:26,712 - INFO - X_train categorical columns and data was after one hot encoding: Index(['Rented_OwnHouse', 'Occupation', 'Education', 'Gender_Male',
+       'Region_East', 'Region_North', 'Region_South', 'Region_West'],
+      dtype='object'):
+:  Rented_OwnHouse   Occupation  ... Region_South  Region_West
+0        Ownhouse     Self_Emp  ...          0.0          1.0
+1        Ownhouse     Self_Emp  ...          1.0          0.0
+2          Rented  Non-officer  ...          0.0          0.0
+3        Ownhouse  Non-officer  ...          0.0          1.0
+4        Ownhouse  Non-officer  ...          0.0          0.0
+5        Ownhouse     Self_Emp  ...          1.0          0.0
+6        Ownhouse  Non-officer  ...          0.0          1.0
+7        Ownhouse     Self_Emp  ...          0.0          0.0
+8          Rented     Self_Emp  ...          0.0          0.0
+9          Rented     Officer2  ...          1.0          0.0
+
+[10 rows x 8 columns]
+2026-12-14 11:40:26,716 - INFO - X_test categorical columns and data was after one hot encoding: Index(['Rented_OwnHouse', 'Occupation', 'Education', 'Gender_Male',
+       'Region_East', 'Region_North', 'Region_South', 'Region_West'],
+      dtype='object'):
+:  Rented_OwnHouse   Occupation  ... Region_South  Region_West
+0          Rented     Self_Emp  ...          0.0          0.0
+1          Rented     Officer3  ...          0.0          0.0
+2          Rented     Officer1  ...          0.0          0.0
+3          Rented  Non-officer  ...          0.0          1.0
+4          Rented     Officer2  ...          0.0          1.0
+5        Ownhouse  Non-officer  ...          0.0          0.0
+6          Rented     Self_Emp  ...          0.0          0.0
+7          Rented     Self_Emp  ...          0.0          0.0
+8        Ownhouse  Non-officer  ...          0.0          0.0
+9        Ownhouse  Non-officer  ...          0.0          0.0
+
+[10 rows x 8 columns]
+2026-12-14 11:40:26,781 - INFO - X_train categorical columns and data was after ordinal encoding: Index(['Gender_Male', 'Region_East', 'Region_North', 'Region_South',
+       'Region_West', 'Rented_OwnHouse_res', 'Occupation_res',
+       'Education_res'],
+      dtype='object'):
+:   Gender_Male  Region_East  ...  Occupation_res  Education_res
+0          0.0          0.0  ...             4.0            0.0
+1          1.0          0.0  ...             4.0            1.0
+2          0.0          0.0  ...             0.0            4.0
+3          1.0          0.0  ...             0.0            4.0
+4          0.0          0.0  ...             0.0            0.0
+5          1.0          0.0  ...             4.0            1.0
+6          1.0          0.0  ...             0.0            4.0
+7          1.0          0.0  ...             4.0            3.0
+8          0.0          0.0  ...             4.0            0.0
+9          1.0          0.0  ...             2.0            4.0
+
+[10 rows x 8 columns]
+2026-12-14 11:40:26,785 - INFO - X_test categorical columns and data was after ordinal encoding: Index(['Gender_Male', 'Region_East', 'Region_North', 'Region_South',
+       'Region_West', 'Rented_OwnHouse_res', 'Occupation_res',
+       'Education_res'],
+      dtype='object'):
+:   Gender_Male  Region_East  ...  Occupation_res  Education_res
+0          1.0          0.0  ...             4.0            4.0
+1          0.0          0.0  ...             3.0            3.0
+2          0.0          1.0  ...             1.0            3.0
+3          1.0          0.0  ...             0.0            4.0
+4          1.0          0.0  ...             2.0            4.0
+5          0.0          0.0  ...             0.0            0.0
+6          0.0          1.0  ...             4.0            3.0
+7          0.0          1.0  ...             4.0            3.0
+8          1.0          1.0  ...             0.0            4.0
+9          1.0          0.0  ...             0.0            4.0
+
+[10 rows x 8 columns]
+2026-12-14 11:40:26,786 - INFO - Train data :Gender_Male            0
+Region_East            0
+Region_North           0
+Region_South           0
+Region_West            0
+Rented_OwnHouse_res    0
+Occupation_res         0
+Education_res          0
+dtype: int64
+2026-12-14 11:40:26,789 - INFO - Test data :Gender_Male            0
+Region_East            0
+Region_North           0
+Region_South           0
+Region_West            0
+Rented_OwnHouse_res    0
+Occupation_res         0
+Education_res          0
+dtype: int64
+2026-12-14 11:40:26,795 - INFO - ===============================================
+2026-12-14 11:40:26,801 - INFO - ================final train data============================:
+:(120000, 12):
+:Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'MonthlyIncome_replaced_yeo_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_res',
+       'Occupation_res', 'Education_res'],
+      dtype='object') :
+:   age_yeo_trim  ...  Education_res
+0     14.359945  ...            0.0
+1     18.440010  ...            1.0
+2     13.309494  ...            4.0
+3     14.870124  ...            4.0
+4     18.440010  ...            0.0
+5     19.765579  ...            1.0
+6     11.356743  ...            4.0
+7     17.060659  ...            3.0
+8     14.359945  ...            0.0
+9     18.887460  ...            4.0
+
+[10 rows x 12 columns]:
+:age_yeo_trim                                0
+NumberOfOpenCreditLinesAndLoans_yeo_trim    0
+NumberRealEstateLoansOrLines_yeo_trim       0
+MonthlyIncome_replaced_yeo_trim             0
+Gender_Male                                 0
+Region_East                                 0
+Region_North                                0
+Region_South                                0
+Region_West                                 0
+Rented_OwnHouse_res                         0
+Occupation_res                              0
+Education_res                               0
+dtype: int64
+2026-12-14 11:40:26,801 - INFO - ===============================================
+2026-12-14 11:40:26,808 - INFO - ================final test data============================:
+:(30000, 12):
+:Index(['age_yeo_trim', 'NumberOfOpenCreditLinesAndLoans_yeo_trim',
+       'NumberRealEstateLoansOrLines_yeo_trim',
+       'MonthlyIncome_replaced_yeo_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_res',
+       'Occupation_res', 'Education_res'],
+      dtype='object') :
+:   age_yeo_trim  ...  Education_res
+0     12.972590  ...            4.0
+1     20.338674  ...            3.0
+2     18.049735  ...            3.0
+3     16.167558  ...            4.0
+4     18.310815  ...            4.0
+5     25.472093  ...            0.0
+6     18.049735  ...            3.0
+7     20.090716  ...            3.0
+8     26.131831  ...            4.0
+9     21.316165  ...            4.0
+
+[10 rows x 12 columns]:
+:age_yeo_trim                                0
+NumberOfOpenCreditLinesAndLoans_yeo_trim    0
+NumberRealEstateLoansOrLines_yeo_trim       0
+MonthlyIncome_replaced_yeo_trim             0
+Gender_Male                                 0
+Region_East                                 0
+Region_North                                0
+Region_South                                0
+Region_West                                 0
+Rented_OwnHouse_res                         0
+Occupation_res                              0
+Education_res                               0
+dtype: int64
+2026-12-14 11:40:26,808 - INFO - Total Final training data: (120000,)
+2026-12-14 11:40:26,813 - INFO - Total no of Rows for Good :1: 111930
+2026-12-14 11:40:26,817 - INFO - Total no of Rows for Bad :0: 8070
+2026-12-14 11:40:26,896 - INFO - After balancing data shape: (223860,)
+2026-12-14 11:40:26,905 - INFO - Total no of Rows for Good :1: 111930
+2026-12-14 11:40:26,914 - INFO - Total no of Rows for Bad :0: 111930
+2026-12-14 11:40:29,338 - INFO - Test Data Accuracy by the model was :0.8035 
+2026-12-14 11:40:29,344 - INFO - Test Data confusion matrix by the model was :[[ 1350   606]
+ [ 5289 22755]] 
+2026-12-14 11:40:29,356 - INFO - Test Data Report by the model was :              precision    recall  f1-score   support
+
+           0       0.20      0.69      0.31      1956
+           1       0.97      0.81      0.89     28044
+
+    accuracy                           0.80     30000
+   macro avg       0.59      0.75      0.60     30000
+weighted avg       0.92      0.80      0.85     30000
+ 
